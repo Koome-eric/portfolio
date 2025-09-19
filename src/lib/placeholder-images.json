@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "headshot",
+      "description": "Professional headshot of a male software developer",
+      "imageUrl": "https://picsum.photos/seed/new-headshot/512/512",
+      "imageHint": "man smiling"
+    },
+    {
+      "id": "project1",
+      "description": "Screenshot of Tahidi AI educational platform",
+      "imageUrl": "https://picsum.photos/seed/project1/600/400",
+      "imageHint": "website screenshot"
+    },
+    {
+      "id": "project2",
+      "description": "Screenshot of a modern website design",
+      "imageUrl": "https://picsum.photos/seed/project2/600/400",
+      "imageHint": "dashboard ui"
+    },
+    {
+      "id": "project3",
+      "description": "Screenshot of a mobile application interface",
+      "imageUrl": "https://picsum.photos/seed/project3/600/400",
+      "imageHint": "mobile app"
+    },
+    {
+      "id": "project4",
+      "description": "Screenshot of a data analytics dashboard",
+      "imageUrl": "https://picsum.photos/seed/project4/600/400",
+      "imageHint": "analytics dashboard"
+    }
+  ]
+}
